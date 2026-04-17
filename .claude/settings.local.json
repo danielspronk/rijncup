@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3 install:*)",
+      "Bash(cp /tmp/rijncup-unpacked/word/media/image1.jpeg assets/images/leiderstrui-achter.jpeg)",
+      "Bash(cp /tmp/rijncup-unpacked/word/media/image2.jpeg assets/images/leiderstrui-voor.jpeg)",
+      "Bash(cp /tmp/rijncup-unpacked/word/media/image4.png assets/images/hero-wageningse-muur.png)",
+      "Bash(cp /tmp/rijncup-unpacked/word/media/image5.png assets/images/peloton.png)",
+      "Bash(cp /tmp/rijncup-unpacked/word/media/image6.jpeg assets/images/start.jpeg)",
+      "Bash(python3)",
+      "mcp__Claude_Preview__preview_start",
+      "Read(//Users/danielspronk/Downloads/**)",
+      "Read(//Users/danielspronk/Eight Media Dropbox/Projecten/Eight Media/Rebrand Eight/2. Assets/Logo/RGB/**)",
+      "Bash(cp \"/Users/danielspronk/Downloads/Dynaplus Logo.svg\" \"/Users/danielspronk/Eight Media Dropbox/Daniel Spronk/Felagund/AI/RijnCup/assets/images/dynaplus-logo.svg\")",
+      "Bash(cp \"/Users/danielspronk/Downloads/Kreeft Logo.svg\" \"/Users/danielspronk/Eight Media Dropbox/Daniel Spronk/Felagund/AI/RijnCup/assets/images/kreeft-logo.svg\")",
+      "Bash(cp \"/Users/danielspronk/Eight Media Dropbox/Projecten/Eight Media/Rebrand Eight/2. Assets/Logo/RGB/Eight-Logo-RGB.svg\" \"/Users/danielspronk/Eight Media Dropbox/Daniel Spronk/Felagund/AI/RijnCup/assets/images/eight-logo.svg\")",
+      "Bash(python3 -)",
+      "Bash(ls ~/Downloads/*.png ~/Downloads/*.jpg)"
+    ]
+  }
+}
