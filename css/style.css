@@ -460,10 +460,13 @@ ul, ol {
   background: var(--color-white);
   color: var(--color-primary-500);
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  border: 2px solid transparent;
 }
 
 .hero-cta:hover {
-  color: var(--color-primary-700);
+  background: transparent;
+  color: var(--color-white);
+  border-color: var(--color-white);
   transform: translateY(-3px);
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
 }
@@ -674,6 +677,14 @@ ul, ol {
   text-decoration: underline;
 }
 
+.class-check {
+  display: inline-block;
+  color: var(--color-accent-600);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  line-height: 1;
+}
+
 /* --- Tables --- */
 .table-wrapper {
   overflow-x: auto;
@@ -725,6 +736,45 @@ ul, ol {
 .points-table tbody tr:nth-child(3) td:nth-child(2) {
   color: var(--color-primary-500);
   font-weight: 700;
+}
+
+.wedstrijd-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.wedstrijd-table th {
+  background: var(--color-primary-500);
+  color: var(--color-white);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  padding: var(--space-3) var(--space-4);
+  text-align: center;
+}
+
+.wedstrijd-table th:nth-child(2) {
+  text-align: left;
+}
+
+.wedstrijd-table td {
+  padding: var(--space-3) var(--space-4);
+  text-align: center;
+  border-bottom: 1px solid var(--color-gray-100);
+}
+
+.wedstrijd-table td:nth-child(2) {
+  text-align: left;
+  font-weight: 500;
+}
+
+.wedstrijd-table tbody tr:nth-child(even) {
+  background: var(--color-gray-50);
+}
+
+.wedstrijd-table tbody tr:hover {
+  background: var(--color-primary-50);
 }
 
 .prize-table td:first-child {
